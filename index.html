@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Orange Praia Hotel</title>
+    <style>
+        /* Variáveis de Cores */
+        :root {
+            --primary: #ff7300;
+            --bg-color: #f4f6f8;
+            --card-bg: #ffffff;
+            --text-main: #2d3436;
+            --text-muted: #636e72;
+            --border: #e2e8f0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        
+        body { background-color: var(--bg-color); color: var(--text-main); padding-bottom: 50px; }
+
+        /* Cabeçalho do Restaurante */
+        .header { background-color: var(--card-bg); padding: 20px; text-align: center; border-bottom: 1px solid var(--border); }
+        .header h1 { font-size: 1.5rem; color: var(--primary); font-weight: 700; }
+        .header p { font-size: 0.9rem; color: var(--text-muted); margin-top: 5px; }
+
+        /* Navegação de Categorias (Estilo App) */
+        .category-nav {
+            display: flex;
+            overflow-x: auto;
+            background-color: var(--card-bg);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            scrollbar-width: none; /* Esconde barra no Firefox */
+        }
+        .category-nav::-webkit-scrollbar { display: none; } /* Esconde barra no Chrome/Safari */
+        
+        .category-btn {
+            background: none;
+            border: none;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-right: 20px;
+            white-space: nowrap;
+            cursor: pointer;
+            padding-bottom: 5px;
+            text-decoration: none;
+        }
+        .category-btn.active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+
+        /* Lista de Produtos */
+        .menu-section { padding: 20px; max-width: 800px; margin: 0 auto; }
+        .section-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 15px; padding-top: 10px; }
+
+        .item-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .item-info { flex: 1; padding-right: 15px; }
+        .item-title { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+        .item-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.4; margin-bottom: 8px; }
+        .item-price { font-size: 1rem; font-weight: 700; color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Orange Praia Hotel</h1>
+        <p>Conheça nossas delícias</p>
+    </header>
+
+    <nav class="category-nav" id="nav">
+        <a href="#petiscos" class="category-btn active">Petiscos</a>
+        <a href="#guarnicoes" class="category-btn">Guarnições</a>
+        <a href="#pizzas" class="category-btn">Pizzas</a>
+        <a href="#bebidas" class="category-btn">Bebidas</a>
+    </nav>
+
+    <main class="menu-section">
+        
+        <div id="petiscos">
+            <h2 class="section-title">Petiscos</h2>
+            
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Filezinho ao Mix de Queijos (250g)</div>
+                    <div class="item-desc">Cubos de filé com molho de mix de queijos. Acompanha torradas.</div>
+                    <div class="item-price">R$ 68,00</div>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Camarão à Paulista (400g)</div>
+                    <div class="item-price">R$ 84,00</div>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Escondidinho de Carne de Sol</div>
+                    <div class="item-desc">Com purê de macaxeira e queijo gratinado.</div>
+                    <div class="item-price">R$ 42,00</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="guarnicoes">
+            <h2 class="section-title">Guarnições</h2>
+            
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Porção de Tapioquinha Coco/Queijo (3 unid.)</div>
+                    <div class="item-price">R$ 27,00</div>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Arroz Branco</div>
+                    <div class="item-price">R$ 16,00</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="pizzas">
+            <h2 class="section-title">Pizzas (Média)</h2>
+            
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Pizza Portuguesa</div>
+                    <div class="item-desc">Presunto, queijo, cebola, tomate, ovo e azeitona.</div>
+                    <div class="item-price">R$ 58,00</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="bebidas">
+            <h2 class="section-title">Bebidas</h2>
+            
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Caipirinha</div>
+                    <div class="item-price">R$ 17,00</div>
+                </div>
+            </div>
+            
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-title">Cerveja Long Neck 355ml</div>
+                    <div class="item-price">R$ 15,00</div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Faz a navegação mudar de cor quando clica
+        const buttons = document.querySelectorAll('.category-btn');
+        buttons.forEach(button => {
+            button.addEventListener('click', function() {
+                buttons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
